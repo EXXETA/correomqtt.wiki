@@ -21,7 +21,7 @@ $JDK_14_HOME/bin/jpackage \
     -i target/shade \
     -n CorreoMQTT \
     --main-jar correomqtt-1.0-SNAPSHOT-runnable.jar \
-    --app-version $CORREO_VERSION \
+    --app-version 99.99.99 \
     --icon ./src/main/deploy/package/Icon.png
 ```
 For rpm just replace ``--type deb`` with ``--type rpm``.
@@ -34,7 +34,7 @@ $JDK_14_HOME/bin/jpackage \
     -i target/shade \
     -n CorreoMQTT \
     --main-jar correomqtt-1.0-SNAPSHOT-runnable.jar \
-    --app-version $CORREO_VERSION \
+    --app-version 99.99.99 \
     --icon ./src/main/deploy/package/Icon.icns
 ```
 
@@ -45,8 +45,8 @@ $JDK_14_HOME/bin/jpackage \
     -d target \
     -i target/shade \
     -n CorreoMQTT \
-    --main-jar correomqtt-$CORREO_VERSION-runnable.jar \
-    --app-version $CORREO_VERSION \
+    --main-jar correomqtt-1.0-SNAPSHOT-runnable.jar \
+    --app-version 99.99.99 \
     --icon ./src/main/deploy/package/Icon.ico \
     --win-dir-chooser \
     --win-menu \
