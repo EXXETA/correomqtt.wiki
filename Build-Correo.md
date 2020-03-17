@@ -7,7 +7,7 @@
 
 ## Run jars
 
-`java -jar target/shade/correomqtt.jar`
+`java -jar target/shade/correomqtt-1.0-SNAPSHOT-runnable.jar`
 
 ## Build native installers
 
