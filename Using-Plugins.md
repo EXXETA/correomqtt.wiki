@@ -1,4 +1,3 @@
-# Plugins
 To install a plugin copy the `.jar` into the `plugins/jars` directory. 
 This directory can be opened through a button in the plugins menu in the application.
 
