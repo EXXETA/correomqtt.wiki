@@ -11,7 +11,7 @@
 
 ## Build native installers
 
-* Install Jpackage, if you want to build native installers from Java 14 (yes, 14): https://jdk.java.net/jpackage/
+* Install Jpackage from Java 14 (yes, 14): https://jdk.java.net/jpackage/
 
 ### Linux
 ```
