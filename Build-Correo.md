@@ -1,3 +1,11 @@
+# Using the Travis-Script
+
+For Linux, make sure that you installed dpkg and rpm before.
+
+`export TRAVIS_BUILD_DIR=/opt/correomqtt # or wherever you checked out correo`
+`./travis/build.bash linux # or windows or osx`
+
+# Manually
 ## Prerequisites
 
 * Install Java 13 e.g. from here https://www.azul.com/downloads/zulu-community/ (Note: No JavaFX is required, as it is handled via maven)
