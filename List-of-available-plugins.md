@@ -1,4 +1,7 @@
+Plugins are downloaded from their repo releases. A list of plugins for each CorreoMQTT version that are automatically installed and updated is maintained here: https://github.com/EXXETA/correomqtt-pluginrepo
+
 ## Plugins bundled with CorreoMQTT
+
 The following plugins will be downloaded / upgraded automatically.
 
 * [advanced-validator-plugin (v0.0.2)](https://github.com/EXXETA/correomqtt-plugin-advanced-validator):
@@ -26,3 +29,6 @@ Check whether a XML conforms to the provided XSD.
 
 * [zip-manipulator-plugin (v0.0.2)](https://github.com/EXXETA/correomqtt-plugin-zip):
 Zip or unzip the message payload or parts of the payload.
+
+* [https://github.com/farion/correomqtt-farion-theme-pack (v0.0.3)](https://github.com/farion/correomqtt-farion-theme-pack)
+Adds some favorite themes.
