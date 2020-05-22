@@ -30,5 +30,5 @@ Check whether a XML conforms to the provided XSD.
 * [zip-manipulator-plugin (v0.0.2)](https://github.com/EXXETA/correomqtt-plugin-zip):
 Zip or unzip the message payload or parts of the payload.
 
-* [farion-theme-pack (v0.0.3)](https://github.com/farion/correomqtt-farion-theme-pack)
+* [farion-theme-pack (v0.0.3)](https://github.com/farion/correomqtt-farion-theme-pack):
 Adds some favorite themes.
