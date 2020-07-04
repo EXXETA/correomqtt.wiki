@@ -6,6 +6,20 @@ If a plugin needs to receive lifecycle-hooks it must implement a class extending
 This plugin class could implement extension points directly, but there will be two different objects created,
 one for the plugin and another one for the extension. 
 
+### Maven Dependencies
+
+```
+    <dependencies>
+        <dependency>
+            <groupId>com.exxeta</groupId>
+            <artifactId>correomqtt</artifactId>
+            <version>0.12.0</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+```
+
+
 ### Access Plugin from Extension
 To access the plugin object for an extension use this constructor
 ```
