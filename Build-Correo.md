@@ -30,7 +30,8 @@ $JDK_14_HOME/bin/jpackage \
     -n CorreoMQTT \
     --main-jar correomqtt-1.0-SNAPSHOT-runnable.jar \
     --app-version 99.99.99 \
-    --icon ./src/main/deploy/package/Icon.png
+    --icon ./src/main/deploy/package/Icon.png \
+    --resource-dir .travis/resources/linux
 ```
 For rpm just replace ``--type deb`` with ``--type rpm``.
 
