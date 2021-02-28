@@ -33,5 +33,5 @@ Zip or unzip the message payload or parts of the payload.
 * [farion-theme-pack (v0.0.3)](https://github.com/farion/correomqtt-farion-theme-pack):
 Adds some favorite themes.
 
-* [systopic-plugin (v0.0.1)](https://github.com/farion/correomqtt-plugin-systopic):
+* [systopic-plugin (v0.0.1)](https://github.com/EXXETA/correomqtt-plugin-systopic):
 Shows the systopics for a connection.
