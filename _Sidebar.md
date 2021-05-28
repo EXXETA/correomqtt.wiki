@@ -1,7 +1,12 @@
 For users
 
+**[[Using Plugins]]**
+
+**[[List of available plugins]]**
+
 For developers
-**[[Build-Correo]]**
+
+**[[Build Correo]]**
 
 **[[Develop Correo]]**
 
