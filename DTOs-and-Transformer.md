@@ -85,24 +85,23 @@ In order to allow collection ui elements to directly make changes visible we hav
 Additionally we have to implement the builder as inner class:
 
 ```
-    public static class DummyPropertiesDTO {
+    public static class DummyPropertiesDTOBuilder {
 
         private StringProperty topicProperty = new SimpleStringProperty();
         private Property<Qos> qosProperty = new SimpleObjectProperty<>();
     
-        public SubscriptionPropertiesDTOBuilder topic(String topic) {
+        public DummyPropertiesDTOBuilder topic(String topic) {
             this.topicProperty.set(topic);
             return this;
         }
 
-        public SubscriptionPropertiesDTOBuilder qos(Qos qos) {
+        public DummyPropertiesDTOBuilder qos(Qos qos) {
             this.qosProperty.setValue(qos);
             return this;
         }
 
-        public SubscriptionPropertiesDTO build() {
-            return new SubscriptionPropertiesDTO(topicProperty,
-                                                 qosProperty);
+        public DummyPropertiesDTO build() {
+            return new DummyPropertiesDTO(topicProperty, qosProperty);
         }
    }
 ```
