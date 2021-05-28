@@ -36,4 +36,5 @@ TODO unify dependency for plugin package
 
 # Plugins
 
-* [[Create-Plugin]]
+* [[What-belongs-in-the-core-what-belongs-in-a-plugin]]
+* [[Create-a-Plugin]]
