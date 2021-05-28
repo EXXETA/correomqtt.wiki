@@ -33,3 +33,7 @@ TODO unify dependency for plugin package
 # Configuration
 
 * How to implement and persist configuration [[Configuration-Concept]]
+
+# Plugins
+
+* [[Create-Plugin]]
