@@ -12,7 +12,11 @@ TODO unify dependency for plugin package
 
 * The gui lives in the JavaFX application thread
 * All work that is not related directly to the ui is outsourced to business
+* Main UI Approach [[Main-UI]]
+* Contextmenu [[Contextmenu-UI]]
+* List/Tables and Cells [[Tables-and-Cells]]
 * Uses JavaFX properties for DTOs: [[DTOs-and-Transformer]]
+* How to implement a theme? [[Create-Theme]]
 
 # Business (org.correomqtt.business)
 
@@ -24,3 +28,7 @@ TODO unify dependency for plugin package
 # GUI <-> Business Communication 
 
 Basically the approach to communicate between GUI and business is based on JavaFX Tasks and business services: [[Communication-between-GUI-and-business]]
+
+# Configuration
+
+* How to implement and persist configuration [[Configuration-Concept]]
