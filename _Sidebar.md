@@ -1,13 +1,21 @@
-For users
+***
+
+**For users**
 
 **[[Using Plugins]]**
 
 **[[List of available plugins]]**
 
-For developers
+
+***
+
+
+**For developers**
 
 **[[Build Correo]]**
 
 **[[Develop Correo]]**
 
 **[[Create a Plugin]]**
+
+***
