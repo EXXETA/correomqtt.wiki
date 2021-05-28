@@ -6,18 +6,18 @@ Welcome to the correomqtt wiki!
 
 ### How to use plugins
 
-**[[Using Plugins]]**
+[[Using Plugins]]
 
-**[[List of available plugins]]**
+[[List of available plugins]]
 
 ## Are you a developer?
 
 ### Want to help with the development of the core application?
 
-**[[Build Correo]]**
+[[Build Correo]]
 
-**[[Develop Correo]]**
+[[Develop Correo]]
 
 ### Want to develop a correo plugin?
 
-**[[Create a Plugin]]**
+[[Create a Plugin]]
