@@ -24,6 +24,7 @@ TODO unify dependency for plugin package
 * Multithreading for running background tasks
 * NO JavaFX dependency (maybe we will introduce a command line interface without JavaFX but with business)
 * Uses Pojos for DTOs: [[DTOs-and-Transformer]]
+* How to call MQTT functionality: [[Develop-MQTT-Hive]]
 
 # GUI <-> Business Communication 
 
