@@ -21,4 +21,6 @@ TODO unify dependency for plugin package
 * NO JavaFX dependency (maybe we will introduce a command line interface without JavaFX but with business)
 * Uses Pojos for DTOs: [[DTOs-and-Transformer]]
 
+# GUI <-> Business Communication 
 
+Basically the approach to communicate between GUI and business is based on JavaFX Tasks and business services: [[Communication-between-GUI-and-business]]
