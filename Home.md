@@ -1,4 +1,8 @@
-Welcome to the correomqtt wiki!
+Welcome to the CorreoMQTT Wiki. 
+
+![CorreoMQTT](https://github.com/EXXETA/correomqtt/blob/develop/icon/ico/Icon_128x128.png)
+
+We are happy that you found the way to our wiki and are interested in using or developing this great and awesome MQTT client.
 
 # Where to start?
 
