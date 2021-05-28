@@ -28,7 +28,7 @@ TODO unify dependency for plugin package
 
 # GUI <-> Business Communication 
 
-Basically the approach to communicate between GUI and business is based on JavaFX Tasks and business services: [[Communication-between-GUI-and-business]]
+* Basically the approach to communicate between GUI and business is based on JavaFX Tasks and business services: [[Communication-between-GUI-and-business]]
 
 # Configuration
 
