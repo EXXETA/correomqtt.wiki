@@ -1,5 +1,3 @@
-***
-
 **For users**
 
 **[[Using Plugins]]**
@@ -17,5 +15,3 @@
 **[[Develop Correo]]**
 
 **[[Create a Plugin]]**
-
-***
