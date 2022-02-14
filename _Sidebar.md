@@ -4,17 +4,17 @@
 
 **For users**
 
-**[[Using Plugins]]**
+* **[[Using Plugins]]**
 
-**[[List of available plugins]]**
+* **[[List of available plugins]]**
 
 
 **For developers**
 
-**[[How to contribute]]**
+* **[[How to contribute]]**
 
-**[[Build Correo]]**
+* **[[Build Correo]]**
 
-**[[Develop Correo]]**
+* **[[Develop Correo]]**
 
-**[[Create a Plugin]]**
+* **[[Create a Plugin]]**
