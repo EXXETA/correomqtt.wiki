@@ -10,6 +10,8 @@
 
 **For developers**
 
+**[[How to contribute]]**
+
 **[[Build Correo]]**
 
 **[[Develop Correo]]**
