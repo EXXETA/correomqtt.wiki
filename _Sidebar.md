@@ -2,14 +2,14 @@
 
 **[[Home]]**
 
+* **[[How to contribute]]**
+
 **For users**
 
 * **[[Using Plugins]]**
 
 
 **For developers**
-
-* **[[How to contribute]]**
 
 * **[[Build Correo]]**
 
