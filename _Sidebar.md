@@ -6,8 +6,6 @@
 
 * **[[Using Plugins]]**
 
-* **[[List of available plugins]]**
-
 
 **For developers**
 
