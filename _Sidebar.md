@@ -1,15 +1,12 @@
-**[[Home]]**
+**QUICK NAV**
 
-***
+**[[Home]]**
 
 **For users**
 
 **[[Using Plugins]]**
 
 **[[List of available plugins]]**
-
-
-***
 
 
 **For developers**
