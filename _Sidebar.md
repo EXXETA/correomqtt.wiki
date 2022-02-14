@@ -1,6 +1,6 @@
 **QUICK NAV**
 
-**[[Home]]**
+* **[[Home]]**
 
 * **[[How to contribute]]**
 
