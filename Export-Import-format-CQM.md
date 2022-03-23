@@ -1,6 +1,4 @@
-Export/import format CQM
-
-Correo is able to export and import messages using a JSON format:
+CorreoMQTT is able to export and import messages using a JSON format:
 
 ```
 {
@@ -14,3 +12,5 @@ Correo is able to export and import messages using a JSON format:
   "publishStatus": PUBLISHED|SUCCEEDED|FAILED
 }
 ```
+
+Files containing a message must have the file postfix `.cqm`.
