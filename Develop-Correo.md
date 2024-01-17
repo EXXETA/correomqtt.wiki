@@ -6,7 +6,10 @@
 +----------+     +----------+       +----------+ 
 ```
 
-TODO unify dependency for plugin package
+# Concepts
+
+* [[Tasks]]
+* [[EventBus]]
 
 # GUI (org.correomqtt.gui)
 
