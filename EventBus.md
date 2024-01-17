@@ -114,6 +114,7 @@ At first we have to extend the event.
 ```Java
 import org.correomqtt.business.eventbus.Event;
 import org.correomqtt.business.eventbus.SubscribeFilter;
+import org.correomqtt.business.eventbus.SubscribeFilterNames.CONNECTION_ID;
 
 @AllArgsConstructor
 @Getter
