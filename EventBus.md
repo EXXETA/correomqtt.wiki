@@ -81,7 +81,7 @@ In this example we listen to multiple events at once. As each event is different
 
 If you want to fire an event, you have to create an event class for that. There is one requirement only, your class must implement `Event`.
 
-```
+```Java
 import org.correomqtt.business.eventbus.Event;
 
 @AllArgsConstructor
@@ -93,13 +93,13 @@ public class PublishEvent implements Event {
 In this case we use Lombok, but it is also possible to use a Java record. 
 
 Afterwards this event can be fired like this:
-```
+```Java
 EventBus.fire(new PublishEvent(myMessageDTO));
 ```
 This will send the event synchronous, which means that all registered listeners for this event will be called and processed before the method comes back.
 
 If you want to fire an event asynchronous, this will work like this:
-```
+```Java
 EventBus.fireAsync(new PublishEvent(myMessageDTO));
 ```
 
@@ -111,7 +111,7 @@ The annotation must be parameterized with a filter name. If an event and and a l
 
 
 At first we have to extend the event.
-```
+```Java
 import org.correomqtt.business.eventbus.Event;
 
 @AllArgsConstructor
@@ -129,7 +129,7 @@ public class PublishEvent implements Event {
 ```
 
 And the listener class the same way.
-```
+```Java
 import org.correomqtt.business.eventbus.EventBus;
 import org.correomqtt.business.eventbus.Subscribe;
 import org.correomqtt.business.eventbus.SubscribeFilter;
