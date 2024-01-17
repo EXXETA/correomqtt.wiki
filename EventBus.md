@@ -145,6 +145,11 @@ public class SomeClazz {
         EventBus.register(this);
     }
 
+    @Subscribe(PublishEvent.class)
+    public void onMessagePublished(){
+      // do something
+    }
+
     @SubscribeFilter(CONNECTION_ID)
     public String getConnectionId() {
         return connectionId;
