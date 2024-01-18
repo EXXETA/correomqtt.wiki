@@ -1,4 +1,9 @@
-# Basic architecture
+# Developer Documentation
+
+## JavaDoc
+[[https://exxeta.github.io/correomqtt/javadoc/]]
+
+## Basic architecture
 
 ```
 +----------+     +----------+       +----------+
@@ -6,12 +11,12 @@
 +----------+     +----------+       +----------+ 
 ```
 
-# Concepts
+## Concepts
 
 * [[Tasks]]
 * [[EventBus]]
 
-# GUI (org.correomqtt.gui)
+## GUI (org.correomqtt.gui)
 
 * The gui lives in the JavaFX application thread
 * All work that is not related directly to the ui is outsourced to business
@@ -21,7 +26,7 @@
 * Uses JavaFX properties for DTOs: [[DTOs-and-Transformer]]
 * How to implement a theme? [[Create-Theme]]
 
-# Business (org.correomqtt.business)
+## Business (org.correomqtt.business)
 
 * All real mqtt communication lives here
 * Multithreading for running background tasks
@@ -29,15 +34,15 @@
 * Uses Pojos for DTOs: [[DTOs-and-Transformer]]
 * How to call MQTT functionality: [[Develop-MQTT-Hive]]
 
-# GUI <-> Business Communication 
+## GUI <-> Business Communication 
 
 * Basically the approach to communicate between GUI and business is based on JavaFX Tasks and business services: [[Communication-between-GUI-and-business]]
 
-# Configuration
+## Configuration
 
 * How to implement and persist configuration [[Configuration-Concept]]
 
-# Plugins
+## Plugins
 
 * [[What-belongs-in-the-core-what-belongs-in-a-plugin]]
 * [[Create-a-Plugin]]
