@@ -1,15 +1,11 @@
-# JavaDoc
-
-[[https://exxeta.github.io/correomqtt/javadoc/]]
-
-## Basic architecture
+# Basic architecture
 
 Correo is a mono repo, this means we have four submodules.
 
-`di` - Dependency Injection SoyDI
-`core` - Things not related to JavaFX and UI
-`gui` - JavaFX desktop ui
-`plugins` - Hold further packages containing the bundled plugins.
+- `di` - Dependency Injection SoyDI
+- `core` - Things not related to JavaFX and UI
+- `gui` - JavaFX desktop ui
+- `plugins` - Hold further packages containing the bundled plugins.
 
 ## DI (org.correomqtt.di)
 
@@ -39,7 +35,11 @@ In this package our dependency injection SoyDI can be found. This also handles o
 
 - How to implement and persist configuration [[Configuration-Concept]]
 
-## Plugins
+# Plugins
 
 - [[What-belongs-in-the-core-what-belongs-in-a-plugin]]
 - [[Create-a-Plugin]]
+
+# JavaDoc
+
+[[https://exxeta.github.io/correomqtt/javadoc/]]
