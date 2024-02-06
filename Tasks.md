@@ -13,7 +13,7 @@ A task must be instantiated and ran afterwards.
 This will look like this:
 
 ```Java
-new PublishTask(getConnectionId(), messageDTO)
+publishTaskFactory.create(getConnectionId(), messageDTO)
            .onSuccess(this::onSuccess)
            .onError(this::onError)
            .run();
@@ -66,9 +66,15 @@ The `onError` callback is called with a `TaskErrorResult<E>`. While `E` is defin
 ## Full usage example
 
 ```Java
+
+    @Inject
+    public MyClass(PublishTaskFactory publishTaskFactory){
+      this.publishTaskFactory = publishTaskFactory;
+    }
+
     @FXML
     public void onButtonClick(){
-        new PublishTask(getConnectionId(), messageDTO)
+        publishTaskFactory.create(getConnectionId(), messageDTO)
                .onSuccess(this::onSuccess)
                .onProgress(this::onProgress)
                .onError(this::onError)
