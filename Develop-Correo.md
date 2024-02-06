@@ -16,7 +16,7 @@ Correo is a mono repo, this means we have four submodules.
 In this package our dependency injection SoyDI can be found. This also handles our event system.
 [[DependencyInjection]]
 
-# Core (org.correomqtt.core)
+## Core (org.correomqtt.core)
 
 - All real mqtt communication lives here
 - Multithreading for running background tasks
@@ -35,11 +35,11 @@ In this package our dependency injection SoyDI can be found. This also handles o
 - Uses JavaFX properties for DTOs: [[DTOs-and-Transformer]]
 - How to implement a theme? [[Create-Theme]]
 
-# Configuration
+## Configuration
 
 - How to implement and persist configuration [[Configuration-Concept]]
 
-# Plugins
+## Plugins
 
 - [[What-belongs-in-the-core-what-belongs-in-a-plugin]]
 - [[Create-a-Plugin]]
